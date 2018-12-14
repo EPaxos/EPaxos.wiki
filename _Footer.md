@@ -1,2 +1,2 @@
 
-EPaxos:  Enjoy Paxos!  Enhance Paxos!
+EPaxos:  Enjoy Paxos, Enhance Paxos!
